@@ -3,7 +3,7 @@
 # Solved: 19-06-2026
 
 class Solution:
-def largestAltitude(self, gain: List[int]) -> int:
+    def largestAltitude(gain) -> int:
         altitudes = [0]
         point=0
         n=len(gain)
